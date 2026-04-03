@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidad – Bot R2D2</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #0a0a0f;
+      --surface: #111118;
+      --border: #2a2a3a;
+      --accent: #00e5ff;
+      --accent2: #7b61ff;
+      --text: #e0e0f0;
+      --muted: #6b6b8a;
+      --mono: 'Space Mono', monospace;
+      --sans: 'IBM Plex Sans', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+    /* Grid background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,229,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,229,255,0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 80px 32px 120px;
+    }
+    header {
+      margin-bottom: 64px;
+      border-left: 3px solid var(--accent);
+      padding-left: 24px;
+    }
+    .tag {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--accent);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      display: block;
+    }
+    h1 {
+      font-family: var(--mono);
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      font-family: var(--mono);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      padding: 36px 40px;
+      margin-bottom: 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(180deg, var(--accent), var(--accent2));
+    }
+    h2 {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    p {
+      font-size: 15px;
+      color: #b0b0cc;
+      margin-bottom: 12px;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      list-style: none;
+      margin: 12px 0;
+    }
+    ul li {
+      font-size: 15px;
+      color: #b0b0cc;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 12px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .robot {
+      font-size: 32px;
+      display: block;
+      margin-bottom: 12px;
+      filter: grayscale(0.3);
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <span class="tag">// docs / legal</span>
+    <h1>Política de<br>Privacidad</h1>
+    <p class="subtitle">Bot-R2D2 · Lima Bots · Última actualización: abril 2025</p>
+  </header>
+
+  <div class="card">
+    <h2>01 · Responsable</h2>
+    <p>Este bot de WhatsApp es operado por <strong style="color:#fff">Lima Bots</strong>, con fines de demostración y uso personal. No somos una empresa de recopilación de datos.</p>
+  </div>
+
+  <div class="card">
+    <h2>02 · Datos que recibimos</h2>
+    <p>Cuando interactúas con el bot a través de WhatsApp, recibimos únicamente:</p>
+    <ul>
+      <li>Tu número de teléfono (proporcionado por la plataforma de Meta)</li>
+      <li>Los mensajes de texto que nos envías</li>
+      <li>La marca de tiempo de cada mensaje</li>
+    </ul>
+    <p>No recopilamos nombre, dirección, correo electrónico ni ningún otro dato personal adicional.</p>
+  </div>
+
+  <div class="card">
+    <h2>03 · Uso de los datos</h2>
+    <p>Los datos recibidos se utilizan exclusivamente para:</p>
+    <ul>
+      <li>Procesar tu mensaje y enviar la respuesta correspondiente</li>
+      <li>Mantener el flujo de conversación dentro del bot</li>
+    </ul>
+    <p>No almacenamos, vendemos ni compartimos tus datos con terceros.</p>
+  </div>
+
+  <div class="card">
+    <h2>04 · Almacenamiento</h2>
+    <p>Los mensajes no se guardan en ninguna base de datos. El flujo se ejecuta en tiempo real y no persiste información entre sesiones.</p>
+  </div>
+
+  <div class="card">
+    <h2>05 · Plataforma de Meta</h2>
+    <p>Este bot utiliza la API de WhatsApp Business de Meta. Al usar WhatsApp, también estás sujeto a la <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank">Política de Privacidad de WhatsApp</a>.</p>
+  </div>
+
+  <div class="card">
+    <h2>06 · Tus derechos</h2>
+    <p>Puedes dejar de interactuar con el bot en cualquier momento. Si tienes preguntas sobre el manejo de tus datos, escríbenos a través del mismo bot o contacta al administrador de Lima Bots.</p>
+  </div>
+
+  <div class="card">
+    <h2>07 · Contacto</h2>
+    <p>Para cualquier consulta relacionada con esta política de privacidad, puedes contactarnos a través de WhatsApp directamente con el bot.</p>
+  </div>
+
+  <footer>
+    <span class="robot">🤖</span>
+    Bot-R2D2 · Lima Bots · Peru<br>
+    Esta política puede actualizarse sin previo aviso.
+  </footer>
+</div>
+</body>
+</html>
